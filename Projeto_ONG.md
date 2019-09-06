@@ -1,4 +1,0 @@
-##  Análise inicial da ONG 
--
-
-
