@@ -58,6 +58,8 @@ Terceiros: <br>
 * **Existe?**<br>
 Depender da aprovacão do presidente e se é cabível financiar um projeto a partir da captacão de recursos.??<br>
 
+Suposição do projeto:<br>
+[Imagem](https://m.imgur.com/a/dPOetCs)
 
 
 
