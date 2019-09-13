@@ -46,10 +46,10 @@ Terceiros: <br>
 .Presidente: define missões e objetivos à empresa. É responsável pelas principais decisões administrativas e enuncia problemas para os seus Conselhos(Estatutário, Executivo e Membros Honorários).<br>
 .Conselho Estatuário: a pedido do presidente, é responsavel por gerenciar a parte de captacao e recursos.<br>
 .Núcleo de Captacão de Recursos: recebe os recursos de outras entidades.<br>
-.Conselho Executivo: <br>
-.Núcleo Administrativo Financeiro: administra financas.??<br>
-.Departamento pessoal: com base nas informacoes do Núcleo ??.<br>
-.Departamento de marketing: criar campanha promocional??<br>
+.Conselho Executivo: responde por questões internas da empresa ligadas à administração.<br>
+.Núcleo Administrativo Financeiro: responsável pela parte financeira da empresa. Recebe verba de parcerias para realizar projetos sociais.<br>
+.Departamento pessoal: área da empresa responsável por "gerenciar" funcionários. Faz contratações, demissões e atribui responsabilidades para os problemas operacionais da empresa.<br>
+.Departamento de marketing: desenvolve planejamentos a respeito da divulgação das missões da empresa. Estuda o comportamento do mercado, das pessoas e utiliza de diferentes canais de mídia para atrair novos parceiros.<br>
 .Conselho dos Membros Honorários: interpreta o que o presidente quer, cria e  gerencia propostas de projetos.??<br>
 .Núcleo Pedagógico e Metodológico de Elaboracão de Projetos: da vida a um projeto??.<br>
 
