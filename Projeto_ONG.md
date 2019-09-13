@@ -26,7 +26,7 @@ Operacional: Núcleos e departamentos.<br>
 Oferece programas e projetos que buscam qualidade de vida para todos, alguns deles são:<br>
 Em 2008-Criacão do núcleo de captação de recursos e curso de Produção Cultural e Curso de Oratória gratuitos para jovens da região do Capão Redondo na Fábrica de Criatividade;<br>
 Em 2014- Implementacão do Projeto Mulheres da Paz e Protejo no Município de Diadema – SP – em parceria com o Ministério da Justiça do Governo Federal e Secretaria Municipal de Defesa Social. O projeto tem como objetivo capacitar 100 mulheres atuantes na comunidade para que se constituam, institucionalmente, como mediadoras sociais a fim de fortalecer as práticas políticas e socioculturais desenvolvidas pelas e para as mesmas, a partir do empoderamento feminino, além de construir e fortalecer redes de prevenção da violência doméstica e enfrentamento às violências que compõem a realidade local e que envolvam jovens e mulheres.<br>
-O tempo gasto para desenvolver esses produtos/servicos possivelmente é de um ano, e a prioridade será daquele que receber mais atencão,  ou seja, o quão popular ele ficou, mais prioridade ele terá.<br>
+O tempo gasto para desenvolver esses produtos/servicos possivelmente é de um ano, e a prioridade será daquele que receber mais atencão,  ou seja, o produto/serviço mais popular terá maior prioridade.<br>
 
 **-Com quais entidades (internas e externas) que interagem?**
 * **Outros departamentos/areas**
@@ -37,10 +37,10 @@ O tempo gasto para desenvolver esses produtos/servicos possivelmente é de um an
 
 **-Como cada entidade (internas e externas à empresa) interage como elas interagem?**<br>
 No lugar mais alto da hierarquia
-Presidente se envolve com todos os Conselhos, sendo que cada Conselho é responsável por um Núcleo, o Núcleo Administrativo  Financeiro coordena o Departamento pessoal e de Marketing.??<br>
+Presidente se envolve com todos os Conselhos, sendo que cada Conselho é responsável por um Núcleo, o Núcleo Administrativo  Financeiro coordena o Departamento pessoal e de Marketing.<br>
 [-Parceiros](http://www.inforedes.org/parcerias.php) -Oferecem apoio aos projetos.<br>
-Clientes: pessoas que participam do projeto??. <br>
-Prestadores de Servicos: voluntários??<br>
+Clientes: pessoas que participam do projeto.<br>
+Prestadores de Servicos: voluntários e funcionários contratados.<br>
 Terceiros: <br>
 
 **-Quais são os processos em que participa cada agente?**<br>
@@ -57,7 +57,7 @@ Terceiros: <br>
 **-Padrões e métodos**
 * **Quais padrões e/ou métodos são utilizados para execução dos processos?**
 * **Existe?**<br>
-Depender da aprovacão do presidente e se é cabível financiar um projeto a partir da captacão de recursos.??<br>
+Depender da aprovacão do presidente e se é cabível financiar um projeto a partir da captacão de recursos, caso se torne popular ganhará mais importância e terá mais chances de ser melhorado com o tempo.<br>
 
 Suposição do projeto:<br>
 [Imagem](https://m.imgur.com/a/dPOetCs)
