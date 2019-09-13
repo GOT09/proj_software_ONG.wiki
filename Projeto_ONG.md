@@ -36,6 +36,7 @@ O tempo gasto para desenvolver esses produtos/servicos possivelmente é de um an
 * **Terceiros**<br>
 
 **-Como cada entidade (internas e externas à empresa) interage como elas interagem?**<br>
+No lugar mais alto da hierarquia
 Presidente se envolve com todos os Conselhos, sendo que cada Conselho é responsável por um Núcleo, o Núcleo Administrativo  Financeiro coordena o Departamento pessoal e de Marketing.??<br>
 [-Parceiros](http://www.inforedes.org/parcerias.php) -Oferecem apoio aos projetos.<br>
 Clientes: pessoas que participam do projeto??. <br>
