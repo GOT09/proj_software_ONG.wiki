@@ -51,7 +51,7 @@ Terceiros: <br>
 .Departamento pessoal: área da empresa responsável por "gerenciar" funcionários. Faz contratações, demissões e atribui responsabilidades para os problemas operacionais da empresa.<br>
 .Departamento de marketing: desenvolve planejamentos a respeito da divulgação das missões da empresa. Estuda o comportamento do mercado, das pessoas e utiliza de diferentes canais de mídia para atrair novos parceiros.<br>
 .Conselho dos Membros Honorários: dado um problema a ser resolvido, deve coordenar equipes para a realização dos projetos.<br>
-.Núcleo Pedagógico e Metodológico de Elaboracão de Projetos: parte da empresa mais próxima do cliente. Deve planejar e realizar o projeto, dado um problema do mundo real.<br>
+.Núcleo Pedagógico e Metodológico de Elaboracão de Projetos: parte da empresa mais próxima do cliente. Deve mobilizar pessoas, planejar e realizar o projeto, dado um problema real.<br>
 
 **-Padrões e métodos**
 * **Quais padrões e/ou métodos são utilizados para execução dos processos?**
