@@ -43,7 +43,7 @@ Prestadores de Servicos: voluntários??<br>
 Terceiros: <br>
 
 **-Quais são os processos em que participa cada agente?**<br>
-.Presidente: almeja atingir as metas estabelecidas, então ele pede para os conselhos o que quer atingir.<br>
+.Presidente: define missões e objetivos à empresa. É responsável pelas principais decisões administrativas e enuncia problemas para os seus Conselhos(Estatutário, Executivo e Membros Honorários).<br>
 .Conselho Estatuário: a pedido do presidente, é responsavel por gerenciar a parte de captacao e recursos.<br>
 .Núcleo de Captacão de Recursos: recebe os recursos de outras entidades.<br>
 .Conselho Executivo: <br>
