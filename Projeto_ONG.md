@@ -60,7 +60,7 @@ Terceiros: <br>
 Depender da aprovacão do presidente e se é cabível financiar um projeto a partir da captacão de recursos, caso se torne popular ganhará mais importância e terá mais chances de ser melhorado com o tempo.<br>
 
 Suposição do projeto:<br>
-[Imagem](https://m.imgur.com/a/dPOetCs)
+Proxima pagina(13/09)
 
 
 
