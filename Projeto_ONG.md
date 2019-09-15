@@ -39,7 +39,7 @@ O tempo gasto para desenvolver esses produtos/servicos possivelmente é de um an
 No lugar mais alto da hierarquia
 Presidente se envolve com todos os Conselhos, sendo que cada Conselho é responsável por um Núcleo, o Núcleo Administrativo  Financeiro coordena o Departamento pessoal e de Marketing.<br>
 [-Parceiros](http://www.inforedes.org/parcerias.php) -Oferecem apoio aos projetos.<br>
-Clientes: pessoas que participam do projeto.<br>
+Clientes: moradores de rua, dependentes químicos, pessoas de baixa renda, etc.<br>
 Prestadores de Servicos: voluntários e funcionários contratados.<br>
 Terceiros: <br>
 
