@@ -2,7 +2,55 @@
 * Dois integrantes especificaram mais em aula o que eles querem que o sistema tenha.<br>
 ### Nossas anotocões:
 ***
-...
+* Orientadores abordam convivente<br>
+* Para os não associados:<br>
+ -Fazem a triagem **(Plano Individual de Atendimento/ PIA):**<br>
+  * ter nome, nome da mãe e data de nascimento( obrigatório)<br>
+  * pode ter informacões vazias<br>
+  * informacões sobre o comportamento<br>
+
+  -Possível atendimento médico, assistência social e CAPS( Centro de Atencão Psico Social)<br>
+
+* Emitem a carteirinha **(ID-> por QRcode)**, armazenam ID no sistema e entregam para convivente( se torna associado).
+
+##  **_Atividade do centro (7h30):_**<br>
+### 1. Café da manhã (7h30)
+  * Máximo: 100 pessoas
+  * Para associados ou não
+  * Pode repetir refeicão (depois que as 100 pessoas pegarem a refeicão)
+  * Um convivente não pode ter mais de 1 ficha
+  * Esquema:<br>
+   ![teste2](https://user-images.githubusercontent.com/39501110/64924313-70a08380-d7b9-11e9-847e-636a867a77c8.jpeg) <br>
+### **2. Banho e Tanque (9h30 e 14h)**
+* 15 pessoas por horário
+* Duracão banho: 5 a 10 min
+* Saber quem são, quantos banhos tomou
+### 3.  Atendimento Social
+* SEAS (Servico Especializado Abordagem Social) - fazem a abordagem ou convivente procura por eles
+* Saber quem foi atendido ( criar PIA para não associados)
+* 10 servicos (saber região) //Parte confusa
+
+### 4. Almoco (11h30) 
+*  Máximo: 300 pessoas
+* Mesmo esquema do café da manhã
+### 5. Oficinas 
+* Tem responsável-> Orientador (pode ser voluntário, oficineiro), ter Registro( nome, CPF,...)
+* Para associados ou não
+* Horário- Dia e Período (Manhã ou Tarde)
+* Várias no mesmo dia
+* Armazenar quem foi, quantidade de participantes
+### 6. Encaminhamento Centro Acolhido
+* Para associados ou não
+* Informam para qual Centro de Acolhimento ir (Nome do Centro) <- Prefeitura manda número de vagas
+* Convivente-> ir ou não -> atualiza número de vagas ( caso foi) -> atualiza número de vagas
+* Saber quem foi
+### 7. Doacão
+* Para associados ou não
+* Ter controle de estoque-> criar inventário de doacão
+
+
+  
+                          
 
 
 ***
