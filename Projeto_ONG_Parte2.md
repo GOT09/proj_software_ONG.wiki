@@ -42,16 +42,28 @@
 ### 6. Encaminhamento Centro Acolhido
 * Para associados ou não
 * Informam para qual Centro de Acolhimento ir (Nome do Centro) <- Prefeitura manda número de vagas
-* Convivente-> ir ou não -> atualiza número de vagas ( caso foi) -> atualiza número de vagas
+* Convivente-> ir ou não -> atualiza número de vagas (caso foi) -> atualiza número de vagas
 * Saber quem foi
 ### 7. Doacão
 * Para associados ou não
 * Ter controle de estoque-> criar inventário de doacão
-
-
-  
-                          
-
+* Convivente-> pede algo-> verifica se tem-> entrega ou não( caso não tenha)
+* Doador (pessoa/ empresa) ->doa  <- entrega recibo para empresa 
+* Saber o que o convivente pegou, quem doou e o que doou
+### 8. Biblioteca
+* Apenas associados
+* Apenas ler lá dentro
+* Prazo de devolucão em hora
+* Cada livro precisa de uma identificacão( ID_livro)
+* Associado-> pede livro-> verifica se tem-> entrega ou não( caso não tenha)
+* Saber quem pegou e que livro leu
+### 9. Restritos
+* Brigas entre associados ou não-> vira associado automaticamente depois da briga (PIA para guests)
+* Não usam servicos específicos
+* Saber motivo
+* Tem tempo de castigo (depende de cada caso)
+* Marcar Ocorrência: data, local, envolvidos
+* Faz análise do comportamento do associado com base na ocorrência-> entra no PIA
 
 ***
 
@@ -59,4 +71,4 @@
 
 ***
 
-...
+Em progresso...
