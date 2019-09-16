@@ -66,7 +66,7 @@
 * Faz análise do comportamento do associado com base na ocorrência-> entra no PIA
 
 
-##  **_Objetivo do projeto:_**<br>
+##  **_Objetivo do projeto: facilitar a identificação dos conviventes por meio de QR Codes (ou outro sistema automatizado) para agilizar as atividades diárias_**<br>
 
 
 ***
