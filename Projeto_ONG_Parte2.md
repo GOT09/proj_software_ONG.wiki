@@ -6,8 +6,8 @@
 * Para os não associados:<br>
  -Fazem a triagem **(Plano Individual de Atendimento/ PIA):**<br>
   * ter nome, nome da mãe e data de nascimento( obrigatório)<br>
-  * pode ter informacões vazias<br>
-  * informacões sobre o comportamento<br>
+  * pode ter informações vazias<br>
+  * informações sobre o comportamento<br>
 
   -Possível atendimento médico, assistência social e CAPS( Centro de Atencão Psico Social)<br>
 
@@ -64,6 +64,10 @@
 * Tem tempo de castigo (depende de cada caso)
 * Marcar Ocorrência: data, local, envolvidos
 * Faz análise do comportamento do associado com base na ocorrência-> entra no PIA
+
+
+##  **_Objetivo do projeto:_**<br>
+
 
 ***
 
