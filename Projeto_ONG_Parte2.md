@@ -72,8 +72,8 @@
 
 ***
 
-### Diagrama de Classes:
+### Diagrama de Classes (esboço):
+
+![20190916_185444](https://user-images.githubusercontent.com/39738137/64996899-901cd680-d8b5-11e9-8e4c-04009ad407a5.jpg)
 
 ***
-
-Em progresso...
