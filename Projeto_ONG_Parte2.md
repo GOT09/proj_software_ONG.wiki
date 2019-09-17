@@ -72,7 +72,7 @@
 
 ***
 
-### Diagrama de Classes (esboço):
+### Diagrama de Classes:
 
 ![diagrama2](https://user-images.githubusercontent.com/39501110/65002066-78028280-d8c8-11e9-89c0-8a2cfedc96d7.jpeg)
 
