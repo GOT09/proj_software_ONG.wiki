@@ -77,6 +77,7 @@ Esboco:
 ![esboco](https://user-images.githubusercontent.com/39501110/65004529-15fb4a80-d8d3-11e9-923d-5285a5bd14c0.jpg)
 
 Diagrama mais detalhado:
-![diagrama2](https://user-images.githubusercontent.com/39501110/65002066-78028280-d8c8-11e9-89c0-8a2cfedc96d7.jpeg)
+![A28364D6-D34E-43D8-A23C-DD6E8294B2DE](https://user-images.githubusercontent.com/39501110/65005661-f8c87b00-d8d6-11e9-87b8-ad40cd141890.jpeg)
+
 
 ***
