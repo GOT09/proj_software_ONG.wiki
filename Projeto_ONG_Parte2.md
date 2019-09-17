@@ -76,4 +76,6 @@
 
 ![20190916_185444](https://user-images.githubusercontent.com/39738137/64996899-901cd680-d8b5-11e9-8e4c-04009ad407a5.jpg)
 
+![diagrama2](https://user-images.githubusercontent.com/39501110/65002066-78028280-d8c8-11e9-89c0-8a2cfedc96d7.jpeg)
+
 ***
