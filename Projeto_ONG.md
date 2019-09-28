@@ -1,6 +1,8 @@
 ## GRUPO
 Gabriela- 31844057 <br>
-Renato- 31851835
+Pedro- 31825672 <br>
+Renato- 31851835 
+
 ## Analise inicial da ONG
 **-Qual é o segmento do mercado em que a empresa atua?**<br>
 Atua em projetos voltados ao Terceiro Setor, em captação de parcerias, patrocínios, planejamento e identificação de sustentabilidade das ações propostas.<br>
