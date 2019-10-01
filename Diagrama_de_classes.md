@@ -35,5 +35,34 @@
 |Empresa |nome_e|nome da empresa|String| até 20 caracteres e filha de Doador
 |Doacao|nome_d|item|String|até 20 caracteres
 | | descricao|detalhes do item|String| até 20 caracteres
+|Envio|item|-|Doacao|item enviado pelo Doador
+| |qnt|quantidade do item|Int|-|
+| |data| data do envio| Data|-|
+|Comprovante|-|-|-|É gerado para o Doador
+|Estoque|-|-|-|Contém as doacoes
+|Histórico|total|total de servicos usados|Int| Intervalo de 1 até 9999
+| |relatorio|contem o servico usado|lista de Servico|-|
+|Servico|nome_s|nome do servico|String|até 15 caracteres
+| |data| dia do servico|Data|-|
+| |hora| horario do servico| Hora|-|
+|Refeicao|limite|maximo de pessoas|Int| Intervalo de 1 até 300, toda Refeicao deve ter pelo menos 1 Comida, filha de Servico
+| | atual|contador de pessoas|Int|comecar em 0 até o limite
+|Almoco|-|-|-|filha de Refeicao
+|Café|-|-|-|filha de Refeicao
+|Comida|descricao|caracteristica da comida|String|até 15 caracteres
+|CentroAcolhido|nome_a|nome do centro|String|filha de Servico, depende de Prefeitura para atualizar as vagas
+| |local|endereco do centro|String|-|
+| |vagas|disponibilidade do centro|Int|-|
+|Prefeitura|nome_p|nome da prefeitura|String| até 30 caracteres
+|Oficina|nome_o|nome da oficina|String|até 30 caracteres, filha de Servico
+| |total|quantidade de participantes|Int| Intervalo de 0 até 99
+| |presentes|quem participou|Lista<Conviventes>|-|
+|Higiene| limite| maximo de pessoas|Int|filha de Servico
+| |atual|contador de pessoas|Int|comeca em 0 até o limite
+|Banho|duracao|tempo de uso|Int|-|
+|Lavaroupa|-|-|-|-|
+
+
+
 
 
