@@ -1,4 +1,5 @@
 # Diagrama
+Grupo está no Home da wiki
 
 ## Versao Manuscrita( difícil de entender, por isso criamos uma versao digital)
 ***
