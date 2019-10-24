@@ -25,9 +25,10 @@ Simplificamos as acões e retiramos os includes e extends excessivos.
 ![uso3](https://user-images.githubusercontent.com/39501110/67344235-e95bd380-f50d-11e9-99fb-dac7600e9cb9.jpeg)
 ![uso4](https://user-images.githubusercontent.com/39501110/67344082-866a3c80-f50d-11e9-823c-261ceafbcacc.jpeg)
 
-## Protótipo dos cenários de caso de uso( _esboco_, slides estao em code)
+## Protótipo dos cenários de caso de uso( _esboco_ com explicacoes, slides estao em code)
 Na primeira imagem representa as telas para Fazer o Checkin e Solicitar Refeicão, a interacão com o sistema é feita a partir de um leitor de cartões que estaria presente no momento, quando o convivente passar, o sistema irá dar uma resposta positiva( permite a passagem) ou negativa( não permite a passagem).<br>
 Para Fazer o Checkin o não-associado deve ter uma carteirinha de Guest( Estaria disponível na entrada do local).<br>
+Percebemos nos ultimos minutos que esquecemos de colocar a tela de limite alcançado nos slides, logo considere essa parte no desenho a lapis.<br>
 
 ![uso5](https://user-images.githubusercontent.com/39501110/67345032-02658400-f510-11e9-84e7-d0f9036ad1b8.jpeg)
 
