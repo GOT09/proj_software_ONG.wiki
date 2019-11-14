@@ -1,5 +1,6 @@
 [1-Revisao](#1) <br>
 [2-Diagrama de sequencia](#2) <br>
+[3-Diagrama de classes de projeto](#3) <br>
 
 <a name="1"></a>
 ## 1 Revisão 
@@ -28,4 +29,25 @@ Buscar doacão
 
 <a name="2"></a>
 ## 2 Diagrama de sequencia
+**Fluxo principal**
 ![Diagrama_sequencia](https://user-images.githubusercontent.com/39501110/68900084-d950a180-0711-11ea-83d3-3593bc17f63a.png)
+
+**Fluxo alt- Passo 2- Convivente é Membro**
+![Diagrama_sequencia (1)](https://user-images.githubusercontent.com/39501110/68900883-968fc900-0713-11ea-86db-22e86a64d075.png)
+
+**Fluxo alt- Passo 2.3- Qrcode invalido**<br>
+![Diagrama_sequencia (2)](https://user-images.githubusercontent.com/39501110/68900929-ad362000-0713-11ea-8e98-06c947080ee7.png)
+
+
+**Fluxo alt- Passo 5-Doacao nao encontrada**
+![Diagrama_sequencia (3)](https://user-images.githubusercontent.com/39501110/68900958-bc1cd280-0713-11ea-8b29-d2ba107e213b.png)
+
+**Fluxo alt-Passo 6-Quantidade maior que disponibilidade**
+![Diagrama_sequencia (4)](https://user-images.githubusercontent.com/39501110/68900999-d060cf80-0713-11ea-9a64-2f8b2c373a9d.png)
+
+**Fluxo alt- Passo 11- Orientador cancela**
+![Diagrama_sequencia (5)](https://user-images.githubusercontent.com/39501110/68901032-e2db0900-0713-11ea-894e-06ddce3f2ac1.png)
+
+***
+<a name="3"></a>
+## 3 Diagrama de classe de projeto
