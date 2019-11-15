@@ -30,23 +30,24 @@ Buscar doacão
 <a name="2"></a>
 ## 2 Diagrama de sequencia
 **Fluxo principal**
-![Diagrama_sequencia](https://user-images.githubusercontent.com/39501110/68900084-d950a180-0711-11ea-83d3-3593bc17f63a.png)
+![Diagrama_sequencia](https://user-images.githubusercontent.com/39501110/68977719-a53fb400-07d7-11ea-9693-b57e8af2ab09.png)
 
 **Fluxo alt- Passo 2- Convivente é Membro**
-![Diagrama_sequencia (1)](https://user-images.githubusercontent.com/39501110/68900883-968fc900-0713-11ea-86db-22e86a64d075.png)
+![Diagrama_sequencia (1)](https://user-images.githubusercontent.com/39501110/68977737-ad97ef00-07d7-11ea-899d-d6b73908c923.png)
 
 **Fluxo alt- Passo 2.3- Qrcode invalido**<br>
-![Diagrama_sequencia (2)](https://user-images.githubusercontent.com/39501110/68900929-ad362000-0713-11ea-8e98-06c947080ee7.png)
-
+![Diagrama_sequencia (2)](https://user-images.githubusercontent.com/39501110/68977760-bd173800-07d7-11ea-8c42-ff6783f028c2.png)
 
 **Fluxo alt- Passo 5-Doacao nao encontrada**
-![Diagrama_sequencia (3)](https://user-images.githubusercontent.com/39501110/68900958-bc1cd280-0713-11ea-8b29-d2ba107e213b.png)
+![Diagrama_sequencia (3)](https://user-images.githubusercontent.com/39501110/68977768-c4d6dc80-07d7-11ea-95b5-0dd80e4421a9.png)
+
 
 **Fluxo alt-Passo 6-Quantidade maior que disponibilidade**
-![Diagrama_sequencia (4)](https://user-images.githubusercontent.com/39501110/68900999-d060cf80-0713-11ea-9a64-2f8b2c373a9d.png)
+![Diagrama_sequencia (4)](https://user-images.githubusercontent.com/39501110/68977776-cc968100-07d7-11ea-97ee-b07e31d220d8.png)
 
 **Fluxo alt- Passo 11- Orientador cancela**
-![Diagrama_sequencia (5)](https://user-images.githubusercontent.com/39501110/68901032-e2db0900-0713-11ea-894e-06ddce3f2ac1.png)
+![Diagrama_sequencia (5)](https://user-images.githubusercontent.com/39501110/68977790-d4eebc00-07d7-11ea-91dc-0c122522be5d.png)
+
 
 ***
 <a name="3"></a>
