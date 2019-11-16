@@ -5,7 +5,7 @@
 <a name="1"></a>
 ## 1 Revisão 
 ### 1.1 Diagrama de domínio
-![dominio](https://user-images.githubusercontent.com/39501110/68899338-377c8500-0710-11ea-84ae-290b27398070.jpeg)
+![dominio2](https://user-images.githubusercontent.com/39501110/68996817-10dc5c80-087e-11ea-8cac-ad95fd1e7a41.jpeg)
 
 ***
 ### 1.2 Especificacão caso de uso
@@ -33,22 +33,23 @@ Buscar doacão
 ![Diagrama_sequencia](https://user-images.githubusercontent.com/39501110/68977719-a53fb400-07d7-11ea-9693-b57e8af2ab09.png)
 
 **Fluxo alt- Passo 2- Convivente é Membro**
-![Diagrama_sequencia (1)](https://user-images.githubusercontent.com/39501110/68977737-ad97ef00-07d7-11ea-899d-d6b73908c923.png)
+![Diagrama_sequencia (6)](https://user-images.githubusercontent.com/39501110/68996786-a7f4e480-087d-11ea-9149-965acfa35a12.png)
 
 **Fluxo alt- Passo 2.3- Qrcode invalido**<br>
-![Diagrama_sequencia (2)](https://user-images.githubusercontent.com/39501110/68977760-bd173800-07d7-11ea-8c42-ff6783f028c2.png)
+![Diagrama_sequencia (3)](https://user-images.githubusercontent.com/39501110/68977768-c4d6dc80-07d7-11ea-95b5-0dd80e4421a9.png)
 
 **Fluxo alt- Passo 5-Doacao nao encontrada**
-![Diagrama_sequencia (3)](https://user-images.githubusercontent.com/39501110/68977768-c4d6dc80-07d7-11ea-95b5-0dd80e4421a9.png)
+![Diagrama_sequencia (4)](https://user-images.githubusercontent.com/39501110/68977776-cc968100-07d7-11ea-97ee-b07e31d220d8.png)
 
 
 **Fluxo alt-Passo 6-Quantidade maior que disponibilidade**
-![Diagrama_sequencia (4)](https://user-images.githubusercontent.com/39501110/68977776-cc968100-07d7-11ea-97ee-b07e31d220d8.png)
+![Diagrama_sequencia (5)](https://user-images.githubusercontent.com/39501110/68977790-d4eebc00-07d7-11ea-91dc-0c122522be5d.png)
 
 **Fluxo alt- Passo 11- Orientador cancela**
-![Diagrama_sequencia (5)](https://user-images.githubusercontent.com/39501110/68977790-d4eebc00-07d7-11ea-91dc-0c122522be5d.png)
+![Diagrama_sequencia (1)](https://user-images.githubusercontent.com/39501110/68977737-ad97ef00-07d7-11ea-899d-d6b73908c923.png)
 
 
 ***
 <a name="3"></a>
 ## 3 Diagrama de classe de projeto
+![projeto1](https://user-images.githubusercontent.com/39501110/68996822-22bdff80-087e-11ea-8bb8-e3ba819fe3d6.jpeg)
