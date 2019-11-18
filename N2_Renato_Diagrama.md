@@ -1,3 +1,12 @@
-### Revisão - diagrama de classes
+## Revisão - diagrama de classes
 
 ![Diagrama de classes](https://user-images.githubusercontent.com/39738137/69016269-bc1f0b80-097b-11ea-955f-0e8fb3870d19.png)
+
+## Revisão - especificação do caso de uso (solicita refeição)
+
+![20191117_225916](https://user-images.githubusercontent.com/39738137/69019217-5c7e2b80-098e-11ea-85e2-a9ca6a57beb3.jpg)
+![20191117_225916](https://user-images.githubusercontent.com/39738137/69019308-cd254800-098e-11ea-8070-54eedb4eb81a.jpg)
+![20191117_225941](https://user-images.githubusercontent.com/39738137/69019355-06f64e80-098f-11ea-9a15-19f60f670108.jpg)
+![20191117_225941](https://user-images.githubusercontent.com/39738137/69019397-43c24580-098f-11ea-9b2f-c505069bde73.jpg)
+![20191117_225941](https://user-images.githubusercontent.com/39738137/69019432-66ecf500-098f-11ea-80f4-2780008eff9f.jpg)
+
