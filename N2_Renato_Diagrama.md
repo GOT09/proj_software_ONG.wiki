@@ -10,3 +10,9 @@
 ![20191117_225941](https://user-images.githubusercontent.com/39738137/69019397-43c24580-098f-11ea-9b2f-c505069bde73.jpg)
 ![20191117_225941](https://user-images.githubusercontent.com/39738137/69019432-66ecf500-098f-11ea-80f4-2780008eff9f.jpg)
 
+# Diagrama de sequência
+
+## Fluxo principal
+
+![Sem título](https://user-images.githubusercontent.com/39738137/69082611-2b9a0700-0a1f-11ea-9468-cc629675ae8d.png)
+
