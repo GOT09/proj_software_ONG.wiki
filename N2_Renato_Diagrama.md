@@ -16,3 +16,6 @@
 
 ![Sem título](https://user-images.githubusercontent.com/39738137/69082611-2b9a0700-0a1f-11ea-9468-cc629675ae8d.png)
 
+## Fluxo alternativo - limite de refeições excedidas
+
+![fluxo alternativo 1](https://user-images.githubusercontent.com/39738137/69083656-51c0a680-0a21-11ea-823f-025b04888fb8.png)
