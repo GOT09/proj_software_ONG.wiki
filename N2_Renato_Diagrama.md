@@ -23,3 +23,7 @@
 ## Fluxo alternativo - convivente está em restrição
 
 ![fluxo alternativo 2](https://user-images.githubusercontent.com/39738137/69084061-31451c00-0a22-11ea-8e09-8eea1c824da1.png)
+
+## Fluxo alternativo - carteirinha inválida
+
+![fluxo alternativo 3](https://user-images.githubusercontent.com/39738137/69089060-84b96900-0a26-11ea-9ca9-59a1c38cf37a.png)
