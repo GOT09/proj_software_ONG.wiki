@@ -2,6 +2,8 @@
 
 ![Diagrama de classes](https://user-images.githubusercontent.com/39738137/69016269-bc1f0b80-097b-11ea-955f-0e8fb3870d19.png)
 
+***
+
 ## Revisão - especificação do caso de uso (solicita refeição)
 
 ![20191117_225916](https://user-images.githubusercontent.com/39738137/69019217-5c7e2b80-098e-11ea-85e2-a9ca6a57beb3.jpg)
@@ -9,6 +11,8 @@
 ![20191117_225941](https://user-images.githubusercontent.com/39738137/69019355-06f64e80-098f-11ea-9a15-19f60f670108.jpg)
 ![20191117_225941](https://user-images.githubusercontent.com/39738137/69019397-43c24580-098f-11ea-9b2f-c505069bde73.jpg)
 ![20191117_225941](https://user-images.githubusercontent.com/39738137/69019432-66ecf500-098f-11ea-80f4-2780008eff9f.jpg)
+
+***
 
 # Diagrama de sequência
 
@@ -27,3 +31,9 @@
 ## Fluxo alternativo - carteirinha inválida
 
 ![fluxo alternativo 3](https://user-images.githubusercontent.com/39738137/69089060-84b96900-0a26-11ea-9ca9-59a1c38cf37a.png)
+
+***
+
+# Diagrama de projeto
+
+![diagrama de projeto](https://user-images.githubusercontent.com/39738137/69094570-660ba000-0a2f-11ea-966b-f24e2484c96e.png)
