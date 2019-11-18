@@ -19,3 +19,7 @@
 ## Fluxo alternativo - limite de refeições excedidas
 
 ![fluxo alternativo 1](https://user-images.githubusercontent.com/39738137/69083656-51c0a680-0a21-11ea-823f-025b04888fb8.png)
+
+## Fluxo alternativo - convivente está em restrição
+
+![fluxo alternativo 2](https://user-images.githubusercontent.com/39738137/69084061-31451c00-0a22-11ea-8e09-8eea1c824da1.png)
