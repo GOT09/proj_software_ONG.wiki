@@ -37,3 +37,11 @@
 # Diagrama de projeto
 
 ![diagrama de projeto](https://user-images.githubusercontent.com/39738137/69094570-660ba000-0a2f-11ea-966b-f24e2484c96e.png)
+
+***
+ 
+# Protótipo final do caso de uso
+
+Telas implementadas a partir de quando o orientador, na página principal do aplicativo, seleciona a opção de realizar refeição. (Obs.: serve para almoço e café da manhã)
+
+![New Mockup 2](https://user-images.githubusercontent.com/39738137/69207940-8bcc9e00-0b30-11ea-9db5-38f1dd066736.png)
